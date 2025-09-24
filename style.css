@@ -1,0 +1,127 @@
+#main{
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    /* position: relative; */
+    /* z-index: -1; */
+}
+
+#main img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    z-index: -1;
+}
+#in{
+    position: absolute;
+    padding: 30px;
+    width: 500px;
+    display: grid;
+    margin-top: 200px;
+    grid-template-columns: auto;
+    text-align: center;
+    background-color: white;
+}
+#in button{
+    background-color: white;
+    color: rgb(2, 223, 186);
+    border-color: rgb(2, 223, 186);
+    margin: 0px 150px;
+    padding: 20px;
+}
+#in h4,h2,h6{
+    padding-top: 20px;
+}
+.con{
+    width: 100%;
+    height: 1000px;
+    display: grid;
+    grid-template-columns: 70% 30%;
+    column-gap: 1px;
+}
+.con .con-right{
+        width: 95%;
+    display: grid;
+        grid-template-columns: auto;
+}
+.con .con-right-h{
+        width: 100%;
+    position: relative;
+    /* display: grid; */
+    /* grid-template-columns: auto; */
+    text-align: center;
+    background-color: white;
+}
+.img1{
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img1 img{
+    width: 100%;
+    height: 100%;
+}
+.con-left{
+    display: grid;
+    columns: gap 5px; ;
+    border: 1px solid  rgb(2, 223, 186) ;
+    grid-template-columns: auto;
+    text-align: center;
+    justify-content: center;
+}
+.con-left h2{
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding-bottom: 20px;
+}
+.con-left .profile{
+    display: grid;
+    width: 100%;
+    grid-template-columns: auto;
+    justify-content: center;
+    margin-top: 8px;
+}
+.profile img{
+        width: 70%;
+    border-radius: 30px;
+    margin: auto;
+    padding-top: 10px;
+}
+.con-left p{
+        font-style: italic;
+    display: flex;
+    text-align: center;
+    margin: 20px;
+}
+.s {
+     width: 100%;
+    height: 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      width: 100%;
+    height: 65px;
+    background-color: black;
+    color: white;
+    text-align: center;
+
+}
+.s h3{
+    margin-top: 2px;
+}
+.con h6{
+    margin-bottom: 100px;
+}
+/* .hh h6{
+    padding-bottom: 100px;
+    margin-top: 100px;
+} */
+.logo{
+    margin-top: 400px ;
+    /* padding-bottom: -1000px; */
+}
